@@ -1,74 +1,114 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
-import { usePopper } from 'react-popper';
-import { ShoppingCart } from 'lucide-react';
-import { useCartStore } from '../../store/cartStore';
-import CartModal from '../cart/CartModal';
-
-const navItems = [
-  { label: 'Home', link: '/' },
-  { label: 'Products', link: '/products' },
-  { label: 'About', link: '/about' },
-  { label: 'Contact', link: '/contact' },
-];
+import React from "react";
+import { Link } from "react-router-dom";
+import SocialLinks from "./SocialLinks";
+import { MenuItem } from "../../types/general";
 
 export default function Header() {
-  const [referenceElement, setReferenceElement] = useState<HTMLButtonElement | null>(null);
-  const [popperElement, setPopperElement] = useState<HTMLDivElement | null>(null);
-  const [showCart, setShowCart] = useState(false);
-  const items = useCartStore((state) => state.items);
-
-  const { styles, attributes } = usePopper(referenceElement, popperElement, {
-    placement: 'bottom-end',
-  });
+  const menuItems: MenuItem[] = [
+    {
+      label: "Inicio",
+      path: "/",
+      // subMenu: [
+      //   { label: "Inicio Uno", path: "/" },
+      //   { label: "Inicio Dos", path: "/home-two" },
+      //   { label: "Inicio Tres", path: "/home-three" },
+      // ],
+    },
+    { label: "Características", path: "#features" },
+    { label: "Productos", path: "#products" },
+    { label: "Ingredientes", path: "#ingredient" },
+    { label: "Precios", path: "#pricing" },
+    // { label: "Contáctanos", path: "#contact" },
+  ];
 
   return (
-    <header className="bg-white shadow-md">
-      <div className="container mx-auto px-4 py-4">
-        <div className="flex items-center justify-between">
-          <Link to="/" className="text-2xl font-bold font-['Oswald']">
-            SUXNIX
-          </Link>
-
-          <nav className="hidden md:block">
-            <ul className="flex space-x-8">
-              {navItems.map((item) => (
-                <li key={item.link}>
-                  <Link
-                    to={item.link}
-                    className="text-gray-700 hover:text-gray-900 font-medium"
-                  >
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </nav>
-
-          <button
-            ref={setReferenceElement}
-            onClick={() => setShowCart(!showCart)}
-            className="relative"
-          >
-            <ShoppingCart className="w-6 h-6" />
-            {items.length > 0 && (
-              <span className="absolute -top-2 -right-2 bg-red-500 text-white rounded-full w-5 h-5 text-xs flex items-center justify-center">
-                {items.length}
-              </span>
-            )}
-          </button>
-
-          {showCart && (
-            <div
-              ref={setPopperElement}
-              style={styles.popper}
-              {...attributes.popper}
-              className="z-50"
-            >
-              <CartModal onClose={() => setShowCart(false)} />
+    <header id="home">
+      <div id="header-top-fixed"></div>
+      <div id="sticky-header" className="menu-area">
+        <div className="container custom-container mx-auto px-4">
+          <div className="row flex flex-wrap">
+            <div className="col-12 w-full">
+              <div className="menu-wrap">
+                <nav className="menu-nav">
+                  <div className="logo">
+                    <Link to="/">
+                      <img
+                        className="h-20"
+                        src="img/logo/logo.png"
+                        alt="Logo"
+                      />
+                    </Link>
+                  </div>
+                  <div className="navbar-wrap main-menu hidden xl:flex">
+                    <ul className="navigation flex">
+                      {menuItems.map((item, index) => (
+                        <li
+                          key={index}
+                          className={
+                            item.subMenu
+                              ? "menu-item-has-children relative"
+                              : ""
+                          }
+                        >
+                          <a href={item.path} className="section-link">
+                            {item.label}
+                          </a>
+                          {item.subMenu && (
+                            <ul className="sub-menu absolute bg-white shadow-lg mt-2">
+                              {item.subMenu.map((subItem, subIndex) => (
+                                <li key={subIndex}>
+                                  <Link to={subItem.path}>{subItem.label}</Link>
+                                </li>
+                              ))}
+                            </ul>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                  <div className="header-action">
+                    <ul className="flex justify-between">
+                      <li>
+                        {/* <Link to="#">
+                          <i className="flaticon-search"></i>
+                        </Link> */}
+                        <div className="header-btn hidden xl:flex">
+                          <a href="/contactanos" className="tg-btn">
+                            contactanos
+                          </a>
+                        </div>
+                      </li>
+                      <li className="block xl:hidden">
+                        <div className="menu-btn">
+                          <i className="flaticon-layout"></i>
+                        </div>
+                      </li>
+                    </ul>
+                  </div>
+                </nav>
+              </div>
             </div>
-          )}
+          </div>
         </div>
+        <div className="mobile-menu">
+          <nav className="menu-box">
+            <div className="close-btn">
+              <i className="fas fa-times"></i>
+            </div>
+            <div className="nav-logo">
+              <Link to="/">
+                <img src="img/logo/logo.png" alt="" />
+              </Link>
+            </div>
+            <div className="menu-outer">
+              {/* Menu pending implementation */}
+            </div>
+            <div className="social-links">
+              <SocialLinks />
+            </div>
+          </nav>
+        </div>
+        <div className="menu-backdrop"></div>
       </div>
     </header>
   );
