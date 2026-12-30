@@ -59,8 +59,8 @@ export default function Footer() {
                   <div className="footer-about">
                     <div className="footer-logo  logo">
                       <a href="#">
-                        <img
-                          src="img/logo/logo.png"
+                        <img width="480" height="209"
+                          src="img/logo/logo.webp"
                           className="bg-white rounded-md"
                           alt="Logo"
                         />
@@ -76,7 +76,7 @@ export default function Footer() {
                     </div>
                     <div className="footer-social">
                       {socialLinks.map((link, index) => (
-                        <a href={link.href} key={index}>
+                        <a href={link.href} key={index} aria-label={link.iconClass.split('fa-').pop()?.replace('-f', '').replace('-in', '')}>
                           <i className={link.iconClass}></i>
                         </a>
                       ))}
@@ -86,7 +86,7 @@ export default function Footer() {
               </div>
               <div className="col-lg-3 col-md-5 col-sm-6">
                 <div className="footer-widget">
-                  <h4 className="fw-title">Sobre Nosotros</h4>
+                  <h3 className="fw-title">Sobre Nosotros</h3>
                   <ul className="list-wrap">
                     {aboutLinks.map((link, index) => (
                       <li key={index}>
@@ -98,7 +98,7 @@ export default function Footer() {
               </div>
               <div className="col-lg-2 col-md-5 col-sm-6">
                 <div className="footer-widget">
-                  <h4 className="fw-title">Soporte</h4>
+                  <h3 className="fw-title">Soporte</h3>
                   <ul className="list-wrap">
                     {supportLinks.map((link, index) => (
                       <li key={index}>
@@ -110,7 +110,7 @@ export default function Footer() {
               </div>
               <div className="col-lg-3 col-md-5">
                 <div className="footer-widget">
-                  <h4 className="fw-title">CONTÁCTANOS</h4>
+                  <h3 className="fw-title">CONTÁCTANOS</h3>
                   <div className="footer-contact-wrap">
                     <p>
                       Comunidad El colorado, Municipio Pueblo Nuevo,
@@ -136,8 +136,8 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-shape one">
-          <img
-            src="img/others/footer_shape01.png"
+          <img width="88" height="212"
+            src="img/others/footer_shape01.webp"
             alt="img"
             className="wow fadeInLeft"
             data-wow-delay=".3s"
@@ -145,8 +145,8 @@ export default function Footer() {
           />
         </div>
         <div className="footer-shape two">
-          <img
-            src="img/others/footer_shape02.png"
+          <img width="104" height="201"
+            src="img/others/footer_shape02.webp"
             alt="img"
             className="wow fadeInRight"
             data-wow-delay=".3s"

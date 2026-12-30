@@ -48,8 +48,9 @@ flowchart TD
 - **Layout:** `App.tsx` renders the header and footer around the active route.
 - **Pages:** each route has one component in `src/pages`.
 - **Sections:** the home page is composed of independent sections from `src/components/home`, in display order: banner, partners, features, products, cooperative story and ingredients.
+- **Fonts:** Oswald and Roboto are served from `public/fonts` and preloaded in `index.html`.
 - **Styling:** `HomePage.tsx` imports the theme stylesheets; they are bundled and apply to the whole site. Tailwind is loaded from `src/index.css`.
-- **Routing on Vercel:** `vercel.json` rewrites every path to `index.html`, so deep links work.
+- **Routing on Vercel:** `vercel.json` rewrites `/contactanos` to `index.html`, so the deep link works and unknown files return 404. Add new routes there.
 
 ### Project structure
 
@@ -70,6 +71,10 @@ flowchart TD
 ├── vercel.json
 └── vite.config.ts
 ```
+
+## Lighthouse
+
+Measured on a local production build, mobile and desktop: Accessibility, Best Practices and SEO score 100. Performance scores 96 to 100.
 
 ## Getting started
 

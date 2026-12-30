@@ -9,8 +9,8 @@ const products = [
       "Recolectada con cuidado por mujeres campesinas, nuestra miel artesanal conserva sus propiedades naturales y refleja una relación armónica entre abejas y productoras. Ideal para endulzar tu vida con salud y conciencia.",
     price: "$89.99",
     oldPrice: "$117.99",
-    mainImg: "/img/products/features_product01.png",
-    shapeImg: "/img/others/pattner-product.png",
+    mainImg: "/img/products/features_product01.webp",
+    shapeImg: "/img/others/pattner-product.webp",
     color: "#FEE431"
   },
   {
@@ -21,8 +21,8 @@ const products = [
       "Cosechado a mano en las montañas de Estelí, nuestro café Oro destaca por su aroma intenso y sabor equilibrado. Es un tributo al trabajo constante y la sabiduría agrícola de nuestras socias.",
     price: "$59.99",
     oldPrice: "$79.99",
-    mainImg: "/img/products/features_product02.png",
-    shapeImg: "/img/others/pattner-product.png",
+    mainImg: "/img/products/features_product02.webp",
+    shapeImg: "/img/others/pattner-product.webp",
   },
   {
     id: 3,
@@ -32,8 +32,8 @@ const products = [
       "Cultivada con técnicas agroecológicas, secada al sol y seleccionada con esmero, nuestra Jamaica ofrece una bebida vibrante, refrescante y rica en beneficios, hecha con manos que preservan la tradición.",
     price: "$69.99",
     oldPrice: "$89.99",
-    mainImg: "/img/products/features_product03.png",
-    shapeImg: "/img/others/pattner-product.png",
+    mainImg: "/img/products/features_product03.webp",
+    shapeImg: "/img/others/pattner-product.webp",
   },
 ];
 
@@ -49,10 +49,10 @@ export default function FeaturesProductsSection() {
             }`}
           >
             <div className="row justify-content-center">
-              <div className="col-lg-6 col-md-8 bg-[url(/img/others/pattner-product.png)] bg-center bg-no-repeat">
+              <div className="col-lg-6 col-md-8 bg-[url(/img/others/pattner-product.webp)] bg-center bg-no-repeat">
                 <div className="features-products-thumb">
                   <div className="main-img">
-                    <img src={product.mainImg} alt="img" />
+                    <img loading="lazy" width="720" height="1080" src={product.mainImg} alt="img" />
                   </div>
                   {/* <img src={product.shapeImg} alt="img" className="shape-img" /> */}
                 </div>
@@ -62,9 +62,9 @@ export default function FeaturesProductsSection() {
                   <h2 className="title">
                     <a href="#">{product.title}</a>
                   </h2>
-                  <h6 className="features-product-quantity">
+                  <p className="features-product-quantity">
                     {product.quantity}
-                  </h6>
+                  </p>
                   <p>{product.description}</p>
                   {/* <div className="features-product-bottom">
                     <a href="#" className="btn">
@@ -83,8 +83,8 @@ export default function FeaturesProductsSection() {
       </div>
       <div className="fp-shapes-wrap">
         <div className="fp-shape-one">
-          <img
-            src="/img/others/features_sec_shape01.png"
+          <img width="115" height="214"
+            src="/img/others/features_sec_shape01.webp"
             alt="shape"
             className="paroller"
             data-paroller-factor="0.25"
@@ -96,8 +96,8 @@ export default function FeaturesProductsSection() {
           />
         </div>
         <div className="fp-shape-two">
-          <img
-            src="/img/others/features_sec_shape02.png"
+          <img width="123" height="177"
+            src="/img/others/features_sec_shape02.webp"
             alt="shape"
             className="paroller"
             data-paroller-factor="-0.25"
@@ -109,8 +109,8 @@ export default function FeaturesProductsSection() {
           />
         </div>
         <div className="fp-shape-three">
-          <img
-            src="/img/others/features_sec_shape03.png"
+          <img width="113" height="142"
+            src="/img/others/features_sec_shape03.webp"
             alt="shape"
             className="paroller"
             data-paroller-factor="0.25"

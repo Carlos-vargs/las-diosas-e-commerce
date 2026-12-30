@@ -10,9 +10,9 @@ export default function BannerSection() {
               <p className="banner-caption">
                 ...Sabores que nacen del esfuerzo y la tierra...
               </p>
-              <h2 className="title">
+              <h1 className="title">
                 Cultivado con amor, cosechado por mujeres rurales.
-              </h2>
+              </h1>
               <a href="#" className="btn btn-two">
                 Nuestros productos
               </a>
@@ -22,12 +22,15 @@ export default function BannerSection() {
         <div className="row">
           <div className="col-12">
             <div className="banner-images flex justify-center">
-              <img
-                src="img/banner/banner_img01.png"
+              <img width="940" height="940"
+                src="img/banner/banner_img01.webp"
+                srcSet="/img/banner/banner_img01_640.webp 640w, /img/banner/banner_img01.webp 940w"
+                sizes="(max-width: 991px) 90vw, 470px"
+                fetchPriority="high"
                 alt="img"
                 className="main-img"
               />
-              <img
+              <img width="1124" height="559"
                 src="img/banner/banner_round_bg.png"
                 alt="img"
                 className="bg-shape"

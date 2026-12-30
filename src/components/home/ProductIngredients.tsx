@@ -1,31 +1,29 @@
+import { Coffee, Droplet, Flower2, Users } from "lucide-react";
+
 const ingredients = [
   {
-    img: "img/others/ingredients_item01.png",
-    alt: "Café Oro Exportable",
+    Icon: Coffee,
     title: "Café Oro Exportable",
     description:
       "Cultivado por mujeres rurales en Pueblo Nuevo, Estelí. Café de alta calidad, seleccionado a mano, con prácticas agroecológicas y compromiso comunitario.",
     delay: ".2s",
   },
   {
-    img: "img/others/ingredients_item02.png",
-    alt: "Miel de Abejas",
+    Icon: Droplet,
     title: "Miel de Abejas",
     description:
       "Miel pura, artesanal, producida respetando la biodiversidad y el bienestar de las abejas. Apoya la salud, el sabor natural y el empoderamiento femenino.",
     delay: ".3s",
   },
   {
-    img: "img/others/ingredients_item03.png",
-    alt: "Flor de Jamaica",
+    Icon: Flower2,
     title: "Flor de Jamaica",
     description:
       "Cultivada y procesada artesanalmente por las socias, ideal para infusiones y recetas saludables. Mantiene viva la tradición agrícola familiar y comunitaria.",
     delay: ".4s",
   },
   {
-    img: "img/others/ingredients_item04.png",
-    alt: "Compromiso Social y Agroecológico",
+    Icon: Users,
     title: "Compromiso Social y Agroecológico",
     description:
       "Cada producto refleja el esfuerzo colectivo, la sostenibilidad y el empoderamiento de las mujeres rurales, promoviendo el desarrollo local y la equidad.",
@@ -40,9 +38,9 @@ export default function ProductIngredients() {
         <div className="row align-items-center justify-content-center">
           <div className="col-xl-5 col-lg-6 col-md-7">
             <div className="ingredients-img">
-              <img src="img/products/features_product01.png" alt="img" />
-              <img
-                src="img/others/ingredients_shape.png"
+              <img width="720" height="1080" src="img/products/features_product01.webp" alt="img" />
+              <img width="263" height="306"
+                src="img/others/ingredients_shape.webp"
                 alt="img"
                 className="shape"
               />
@@ -64,11 +62,12 @@ export default function ProductIngredients() {
                       data-wow-delay={item.delay}
                     >
                       <div className="ingredients-thumb">
-                        {/* <img src={item.img} alt={item.alt} /> */}
-                        <img className="w-[88px] h-[100px] bg-gray-300"></img>
+                        <span className="ingredients-hex" aria-hidden="true">
+                          <item.Icon size={40} strokeWidth={1.75} />
+                        </span>
                       </div>
                       <div className="ingredients-content">
-                        <h5 className="title">{item.title}</h5>
+                        <h3 className="title">{item.title}</h3>
                         <p>{item.description}</p>
                       </div>
                     </div>

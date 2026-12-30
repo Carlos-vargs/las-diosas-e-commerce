@@ -1,11 +1,8 @@
 import "../../public/css/bootstrap.min.css";
 import "../../public/css/animate.min.css";
-import "../../public/css/magnific-popup.css";
 import "../../public/css/fontawesome-all.min.css";
 import "../../public/css/flaticon.css";
-import "../../public/css/jquery-ui.css";
 import "../../public/css/odometer.css";
-import "../../public/css/slick.css";
 import "../../public/css/default.css";
 import "../../public/css/style.css";
 import "../../public/css/responsive.css";

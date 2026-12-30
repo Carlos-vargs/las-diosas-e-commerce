@@ -35,7 +35,6 @@
 */
 
 /* 1. Theme default css */
-@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap");
 
 /*=============================
 	1. Variable CSS
@@ -45,9 +44,9 @@
   --tg-heading-font-family: "Oswald", sans-serif;
   --tg-primary-color: #faa432;
   --tg-secondary-color: #0d9b4d;
-  --tg-body-font-color: #777777;
+  --tg-body-font-color: #5c5c5c;
   --tg-heading-font-color: #222222;
-  --tg-paragraph-color: #777777;
+  --tg-paragraph-color: #5c5c5c;
   --tg-body-font-size: 16px;
   --tg-body-font-weight: 400;
   --tg-heading-font-weight: 500;
@@ -2870,9 +2869,15 @@ body.search-visible {
   transform: translateY(0);
   transition: 0.3s linear;
 }
-.ingredients-thumb img {
+.ingredients-hex {
   clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 88px;
+  height: 100px;
+  background: var(--tg-secondary-color);
+  color: var(--tg-white);
 }
 .ingredients-content .title {
   font-size: 20px;
@@ -7007,4 +7012,22 @@ body.search-visible {
 }
 .order__info-wrap p a {
   text-decoration: underline;
+}
+
+/* Orange text on light backgrounds needs a darker shade to stay readable. */
+.section-title:not(.white-title) .sub-title,
+.contact-form-wrap .section-title .sub-title,
+.banner-content .banner-caption {
+  color: #935600;
+}
+
+/* White 14px text needs a slightly darker green. */
+.tg-btn {
+  background: #0a7f3f;
+}
+
+@media (max-width: 640px) {
+  .breadcrumb-area.breadcrumb-bg {
+    background-image: url(/img/bg/video_bg_mobile.webp);
+  }
 }

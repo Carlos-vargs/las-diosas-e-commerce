@@ -8,7 +8,7 @@ export default function ProductFormula() {
         <div className="row align-items-center">
           <div className="col-lg-6 order-0 order-lg-2">
             <div className="formula-img">
-              <img src="img/others/people.png" alt="img" />
+              <img width="960" height="960" src="img/others/people.webp" alt="img" />
             </div>
           </div>
           <div className="col-lg-6">

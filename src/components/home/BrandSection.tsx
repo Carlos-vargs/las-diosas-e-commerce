@@ -3,7 +3,7 @@ import React from "react";
 const brandItems = [
   {
     id: 1,
-    src: "img/brand/brand_01.png",
+    src: "img/brand/brand_01.webp",
     alt: "brand",
     extraClasses: "",
   },
@@ -26,6 +26,8 @@ export default function BrandSection() {
               <div className="brand-item">
                 <a href="#">
                   <img
+                    width="624"
+                    height="93"
                     src={item.src}
                     className={`${item.extraClasses}`}
                     alt={item.alt}

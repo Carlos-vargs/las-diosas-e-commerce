@@ -31,7 +31,7 @@ export default function FeaturesSection() {
   return (
     <section
       id="features"
-      className="features-area features-bg bg-[url(/img/bg/features_bg.png)] bg-top bg-no-repeat"
+      className="features-area features-bg bg-[url(/img/bg/features_bg.webp)] bg-top bg-no-repeat"
     >
       <div className="container">
         <div className="row align-items-center">
@@ -40,7 +40,7 @@ export default function FeaturesSection() {
               className="features-img flex justify-center wow featuresRollOut"
               data-wow-delay=".3s"
             >
-              <img src="img/others/features_img.png" alt="Features" />
+              <img width="500" height="500" src="img/others/features_img.webp" alt="Features" />
             </div>
           </div>
           <div className="col-xxl-6 col-lg-7">
@@ -53,7 +53,7 @@ export default function FeaturesSection() {
                         <i className={feature.icon}></i>
                       </div>
                       <div className="features-content">
-                        <h4 className="title">{feature.title}</h4>
+                        <h2 className="title">{feature.title}</h2>
                         <p>{feature.description}</p>
                       </div>
                     </div>

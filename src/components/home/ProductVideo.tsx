@@ -17,10 +17,10 @@ export default function ProductVideo() {
         </div>
       </div>
       <div className="video-shape one">
-        <img src="img/others/video_shape01.png" alt="shape" />
+        <img width="136" height="131" src="img/others/video_shape01.webp" alt="shape" />
       </div>
       <div className="video-shape two">
-        <img src="img/others/video_shape02.png" alt="shape" />
+        <img width="133" height="211" src="img/others/video_shape02.webp" alt="shape" />
       </div>
     </div>
   );

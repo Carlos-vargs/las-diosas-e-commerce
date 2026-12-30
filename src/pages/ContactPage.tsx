@@ -1,16 +1,26 @@
+import { useEffect } from "react";
+
 const ContactPage = () => {
+  useEffect(() => {
+    const previous = document.title;
+    document.title = "Contáctanos | Coopamujer R.L.";
+    return () => {
+      document.title = previous;
+    };
+  }, []);
+
   return (
     <main className="main-area fix">
-      <section className="breadcrumb-area bg-[url(/img/bg/video_bg.jpeg)] breadcrumb-bg">
+      <section className="breadcrumb-area bg-[url(/img/bg/video_bg.webp)] breadcrumb-bg">
         <div className="container">
           <div className="row justify-content-center">
             <div className="col-xl-10">
               <div className="breadcrumb-content text-center">
-                <h2 className="title">Contáctanos</h2>
+                <h1 className="title">Contáctanos</h1>
                 <nav aria-label="Breadcrumbs" className="breadcrumb-trail">
                   <ul className="breadcrumb">
                     <li className="breadcrumb-item trail-item trail-begin">
-                      <a href="index.html">
+                      <a href="/">
                         <span>Inicio</span>
                       </a>
                     </li>
@@ -24,10 +34,10 @@ const ContactPage = () => {
           </div>
         </div>
         <div className="video-shape one">
-          <img src="/img/others/video_shape01.png" alt="shape" />
+          <img width="136" height="131" src="/img/others/video_shape01.webp" alt="shape" />
         </div>
         <div className="video-shape two">
-          <img src="/img/others/video_shape02.png" alt="shape" />
+          <img width="133" height="211" src="/img/others/video_shape02.webp" alt="shape" />
         </div>
       </section>
 
@@ -44,7 +54,7 @@ const ContactPage = () => {
                     <i className="far fa-map"></i>
                   </div>
                   <div className="contact-content">
-                    <h5 className="title">Dirección de las instalaciones</h5>
+                    <h2 className="title">Dirección de las instalaciones</h2>
                     <p className="contact-desc">
                       Pueblo Nuevo, Esteli, Nicaragüa
                     </p>
@@ -60,7 +70,7 @@ const ContactPage = () => {
                     <i className="fas fa-phone"></i>
                   </div>
                   <div className="contact-content">
-                    <h5 className="title">Teléfono</h5>
+                    <h2 className="title">Teléfono</h2>
                     <p className="contact-desc">
                       (+505) 0000-0000 <br /> (+505) 0000-0000
                     </p>
@@ -76,7 +86,7 @@ const ContactPage = () => {
                     <i className="fas fa-globe"></i>
                   </div>
                   <div className="contact-content">
-                    <h5 className="title">Conexión web</h5>
+                    <h2 className="title">Conexión web</h2>
                     <p className="contact-desc">
                       cooperativapazyamor@gmail.com <br />{" "}
                       cooperativa-paz-y-amor.com

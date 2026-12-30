@@ -14,7 +14,7 @@ const SocialLinks = () => {
     <ul className="clearfix">
       {socialLinks.map((link, index) => (
         <li key={index}>
-          <Link to={link.path}>
+          <Link to={link.path} aria-label={link.iconClass.split('fa-').pop()?.replace('-f', '').replace('-in', '')}>
             <i className={link.iconClass}></i>
           </Link>
         </li>

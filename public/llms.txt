@@ -1,0 +1,8 @@
+# Coopamujer R.L.
+
+> Cooperativa Multisectorial Paz y Amor entre Mujeres R.L., Pueblo Nuevo, Estelí (Nicaragua). Mujeres rurales que producen café oro, miel pura y flor de jamaica.
+
+## Páginas
+
+- [Inicio](https://coopamujer.vercel.app/): productos, historia e ingredientes
+- [Contáctanos](https://coopamujer.vercel.app/contactanos): datos de contacto y ubicación

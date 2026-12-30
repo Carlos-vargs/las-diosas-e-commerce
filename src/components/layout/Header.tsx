@@ -32,9 +32,9 @@ export default function Header() {
                 <nav className="menu-nav">
                   <div className="logo">
                     <Link to="/">
-                      <img
-                        className="h-20"
-                        src="img/logo/logo.png"
+                      <img width="480" height="209"
+                        className="h-20 w-auto"
+                        src="img/logo/logo.webp"
                         alt="Logo"
                       />
                     </Link>
@@ -97,7 +97,7 @@ export default function Header() {
             </div>
             <div className="nav-logo">
               <Link to="/">
-                <img src="img/logo/logo.png" alt="" />
+                <img width="480" height="209" src="img/logo/logo.webp" alt="" />
               </Link>
             </div>
             <div className="menu-outer">
