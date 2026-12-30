@@ -1,18 +1,4 @@
-import React, { useState, useCallback } from "react";
-import { GoogleMap, Marker, useLoadScript } from "@react-google-maps/api";
-
 const ContactPage = () => {
-  const MAPS_API_KEY =
-    import.meta.env.VITE_GOOGLE_MAPS_API_KEY || "AQUI_TU_API_KEY";
-  const mapContainerStyle = { width: "100%", height: "350px" };
-  const defaultCenter = { lat: 13.3795, lng: -86.48025 };
-
-  const { isLoaded } = useLoadScript({ googleMapsApiKey: MAPS_API_KEY });
-  const [marker, setMarker] = useState(defaultCenter);
-  const onMapClick = useCallback((e) => {
-    setMarker({ lat: e.latLng.lat(), lng: e.latLng.lng() });
-  }, []);
-
   return (
     <main className="main-area fix">
       <section className="breadcrumb-area bg-[url(/img/bg/video_bg.jpeg)] breadcrumb-bg">
@@ -108,11 +94,11 @@ const ContactPage = () => {
             <div className="col-xl-6">
               <div id="contact-map">
                 <iframe
-                  src="https://www.google.com/maps?q=13.2723533,-86.5319933&z=15&output=embed"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=-86.5420%2C13.2654%2C-86.5220%2C13.2793&layer=mapnik&marker=13.2723533%2C-86.5319933"
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Ubicación en Google Maps"
+                  title="Mapa de ubicación"
                 ></iframe>
               </div>
             </div>

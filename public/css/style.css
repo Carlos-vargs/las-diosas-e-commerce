@@ -1024,7 +1024,7 @@ body.search-visible {
 }
 .search-backdrop {
   background: #000;
-  cursor: url(img/icons/cross-out.png), pointer;
+  cursor: url(/img/icons/cross-out.png), pointer;
   z-index: 99;
   visibility: hidden;
 }
@@ -1440,7 +1440,7 @@ body.search-visible {
   position: absolute;
   left: 38%;
   top: 50%;
-  background-image: url(img/products/features_product_dots.png);
+  background-image: url(/img/products/features_product_dots.png);
   width: 706px;
   height: 706px;
   z-index: -1;
@@ -1465,7 +1465,7 @@ body.search-visible {
 .features-product-content .title::after {
   content: "";
   display: block;
-  background-image: url(img/others/title_shape.svg);
+  background-image: url(/img/others/title_shape.svg);
   width: 79px;
   height: 14px;
   background-repeat: no-repeat;
@@ -2974,7 +2974,7 @@ body.search-visible {
 .formula-list li::before {
   content: "";
   display: block;
-  background-image: url(img/icons/right_arrow.svg);
+  background-image: url(/img/icons/right_arrow.svg);
   width: 20px;
   height: 20px;
   background-repeat: no-repeat;
@@ -3899,7 +3899,7 @@ body.search-visible {
 .format-quote blockquote::before,
 .blog-details-content blockquote::before {
   content: "";
-  background-image: url(img/icons/blockquote_icon.png);
+  background-image: url(/img/icons/blockquote_icon.png);
   position: absolute;
   right: 40px;
   top: 28px;
@@ -4834,7 +4834,7 @@ body.search-visible {
 
 /* 5. Banner */
 .tg-banner-area.banner-bg {
-  background-image: url(img/banner/tg_banner_bg.jpg);
+  background-image: url(/img/banner/tg_banner_bg.jpg);
   background-position: bottom center;
   background-size: cover;
   padding: 140px 0 230px;
@@ -4847,7 +4847,7 @@ body.search-visible {
   position: absolute;
   left: 0px;
   bottom: -2px;
-  background-image: url("img/banner/banner_bg_shape.png");
+  background-image: url("/img/banner/banner_bg_shape.png");
   width: 100%;
   height: 210px;
   background-repeat: no-repeat;
@@ -5064,7 +5064,7 @@ body.search-visible {
   position: absolute;
   left: 0px;
   bottom: -2px;
-  background-image: url("img/banner/banner_bg_shape.png");
+  background-image: url("/img/banner/banner_bg_shape.png");
   width: 100%;
   height: 210px;
   background-repeat: no-repeat;
