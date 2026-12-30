@@ -1,6 +1,14 @@
-import { useEffect } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 
 const ContactPage = () => {
+  const [sent, setSent] = useState(false);
+
+  // Demo only: confirm to the visitor without sending anything.
+  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    event.currentTarget.reset();
+    setSent(true);
+  };
   useEffect(() => {
     const previous = document.title;
     document.title = "Contáctanos | Coopamujer R.L.";
@@ -122,7 +130,7 @@ const ContactPage = () => {
                 </div>
                 <form
                   id="contact-form"
-                  action="inc/contact.php"
+                  onSubmit={handleSubmit}
                   className="contact-form"
                   data-toggle="validator"
                 >
@@ -183,7 +191,9 @@ const ContactPage = () => {
                       enviar solicitud
                     </button>
                   </div>
-                  <div className="messages"></div>
+                  <div className="messages mt-3" role="status">
+                    {sent && "¡Gracias! Tu solicitud fue enviada."}
+                  </div>
                 </form>
               </div>
             </div>

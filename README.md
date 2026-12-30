@@ -97,5 +97,5 @@ npm run dev
 This is a demo.
 
 - The product, about, cart and checkout pages exist in `src/pages` but their routes are disabled.
-- The contact form does not send messages yet.
+- The contact form is for demo only: it shows a confirmation and sends nothing.
 - Phone numbers and part of the footer text are placeholders.
